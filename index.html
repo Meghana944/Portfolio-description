@@ -1,0 +1,276 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Somu Meghana | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- Navigation -->
+    <header>
+        <nav class="navbar">
+            <a href="#home" class="logo">Meghana<span>.</span></a>
+
+            <ul class="nav-links" id="navLinks">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#about">About</a></li>
+                <li><a href="#skills">Skills</a></li>
+                <li><a href="#education">Education</a></li>
+                <li><a href="#projects">Projects</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+            <button class="menu-btn" id="menuBtn" aria-label="Toggle navigation">☰</button>
+        </nav>
+    </header>
+
+    <!-- Home Section -->
+    <section id="home" class="home section">
+        <div class="home-content">
+            <p class="welcome">WELCOME TO MY PORTFOLIO</p>
+
+            <h1>Hi, I'm <span>Somu Meghana</span></h1>
+
+            <h2>I'm a <span id="typing"></span></h2>
+
+            <p>
+                I am a Computer Science Engineering student passionate about
+                Python development, web technologies, and building useful
+                applications. I enjoy learning new technologies and solving
+                real-world problems through programming.
+            </p>
+
+            <div class="home-buttons">
+                <a href="#projects" class="btn">View Projects</a>
+                <a href="#contact" class="btn btn-outline">Contact Me</a>
+            </div>
+
+            <div class="social-links">
+                <a href="https://www.linkedin.com/in/meghana-somu-35a857380"
+                   target="_blank" rel="noopener noreferrer">LinkedIn ↗</a>
+                <a href="mailto:somumeghana1234@gmail.com">Email ↗</a>
+            </div>
+        </div>
+
+        <div class="profile-container">
+            <div class="profile-circle">
+                <img src="images/profile.jpg" alt="Somu Meghana"
+                     onerror="this.style.display='none'; this.parentElement.classList.add('no-photo');">
+                <span class="profile-initials">SM</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section">
+        <p class="section-subtitle">GET TO KNOW ME</p>
+        <h2 class="section-title">About <span>Me</span></h2>
+
+        <div class="about-card">
+            <p>
+                Hello! I am Somu Meghana, a Computer Science and Engineering
+                student at Tirumala Engineering College, Jonnalagadda,
+                Narasaraopet.
+            </p>
+
+            <p>
+                I have knowledge of C, Python, HTML, CSS, and JavaScript.
+                I am interested in Python development, web development,
+                automation, and artificial intelligence.
+            </p>
+
+            <p>
+                I have developed projects such as a Python Voice Assistant
+                and a Simple Web-based Chatbot. My goal is to become a skilled
+                software developer and continuously improve my technical
+                knowledge.
+            </p>
+        </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section">
+        <p class="section-subtitle">MY TECHNICAL KNOWLEDGE</p>
+        <h2 class="section-title">My <span>Skills</span></h2>
+
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon">💻</div>
+                <h3>Programming</h3>
+                <p>C</p>
+                <p>Python</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>Web Technologies</h3>
+                <p>HTML</p>
+                <p>CSS</p>
+                <p>JavaScript</p>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🤝</div>
+                <h3>Soft Skills</h3>
+                <p>Time Management</p>
+                <p>Creativity</p>
+                <p>Communication</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section">
+        <p class="section-subtitle">MY ACADEMIC JOURNEY</p>
+        <h2 class="section-title">My <span>Education</span></h2>
+
+        <div class="education-container">
+            <div class="education-card">
+                <span class="year">2023 - 2027</span>
+                <h3>B.Tech - Computer Science Engineering</h3>
+                <p>Tirumala Engineering College</p>
+                <p>Jonnalagadda, Narasaraopet</p>
+                <strong>Percentage: 85%</strong>
+            </div>
+
+            <div class="education-card">
+                <span class="year">2021 - 2023</span>
+                <h3>Intermediate - MPC</h3>
+                <p>AP Model Junior College</p>
+                <p>Dechavaram</p>
+                <strong>Percentage: 95%</strong>
+            </div>
+
+            <div class="education-card">
+                <span class="year">2020 - 2021</span>
+                <h3>SSC</h3>
+                <p>AP Model School</p>
+                <p>Dechavaram</p>
+                <strong>Percentage: 95%</strong>
+            </div>
+        </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section">
+        <p class="section-subtitle">WHAT I HAVE BUILT</p>
+        <h2 class="section-title">My <span>Projects</span></h2>
+
+        <div class="cards-container">
+            <div class="project-card">
+                <div class="card-icon">🎙️</div>
+                <h3>Python Voice Assistant</h3>
+                <p>
+                    Developed a Python-based voice assistant that recognizes
+                    voice commands and performs tasks such as web searches,
+                    opening applications, telling time, and responding
+                    through text-to-speech.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>Speech Recognition</span>
+                    <span>Automation</span>
+                </div>
+            </div>
+
+            <div class="project-card">
+                <div class="card-icon">🤖</div>
+                <h3>Simple Web-based Chatbot</h3>
+                <p>
+                    Developed a rule-based chatbot using Python that interacts
+                    with users and responds to basic queries. Implemented
+                    backend logic with a simple web interface.
+                </p>
+                <div class="tags">
+                    <span>Python</span>
+                    <span>HTML</span>
+                    <span>CSS</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Internship Section -->
+    <section id="internship" class="section">
+        <p class="section-subtitle">MY PROFESSIONAL EXPERIENCE</p>
+        <h2 class="section-title">Internship & <span>Achievements</span></h2>
+
+        <div class="about-card">
+            <h3>Blackbucks Engineering</h3>
+            <p><strong>Internship: Generative AI & Prompt Engineering</strong></p>
+            <p>
+                Completed an internship focused on ChatGPT,
+                Prompt Engineering, and Generative AI.
+            </p>
+            <br>
+            <h3>Achievements</h3>
+            <ul>
+                <li>Developed a voice-controlled assistant using Python.</li>
+                <li>Designed a responsive user interface.</li>
+            </ul>
+        </div>
+    </section>
+
+    <!-- Certifications Section -->
+    <section id="certifications" class="section">
+        <p class="section-subtitle">MY LEARNING JOURNEY</p>
+        <h2 class="section-title">My <span>Certifications</span></h2>
+
+        <div class="cards-container">
+            <div class="card">
+                <div class="card-icon">📜</div>
+                <h3>C Programming</h3>
+                <p>Infosys Springboard</p>
+                <span>March - April 2025</span>
+            </div>
+
+            <div class="card">
+                <div class="card-icon">🌐</div>
+                <h3>HTML & CSS Crash Course</h3>
+                <p>Coursera</p>
+                <span>April - May 2025</span>
+            </div>
+        </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section">
+        <p class="section-subtitle">LET'S CONNECT</p>
+        <h2 class="section-title">Contact <span>Me</span></h2>
+
+        <div class="contact-card">
+            <p>I'm always interested in learning and exploring new opportunities.</p>
+
+            <p>📧 Email:
+                <a href="mailto:somumeghana1234@gmail.com">
+                    somumeghana1234@gmail.com
+                </a>
+            </p>
+
+            <p>📞 Phone: <a href="tel:+918978382930">8978382930</a></p>
+
+            <p>📍 Location: Palnadu District, Andhra Pradesh, India</p>
+
+            <p>🔗 LinkedIn:
+                <a href="https://www.linkedin.com/in/meghana-somu-35a857380"
+                   target="_blank" rel="noopener noreferrer">
+                    Visit My LinkedIn
+                </a>
+            </p>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <p>© 2026 Somu Meghana. All Rights Reserved.</p>
+        <a href="#home">Back to Top ↑</a>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
